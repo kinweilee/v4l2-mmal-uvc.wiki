@@ -13,10 +13,10 @@ MMAL is a Multi-Media Abstraction Layer API for Rasberry Pi's Broadcom SOC. It p
 ## V4L2
 V4L2 is video API for linux, and is designed to support a wide variety of devices.
 
-##V4l2-MMAL-UVC
+## V4l2-MMAL-UVC
 And so v4l2-mmal-uvc was developed to integrate these three aspects to hardware encode RGB24 or UYVY formats directly into UVC so that a Pi Zero can be used as a webcam.
 
-
+## Previous work
 The original code was developed by
 Laurent Pinchart uvc-gadget
 Bhupesh Sharma uvc-gadget patches 
